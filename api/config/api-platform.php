@@ -29,12 +29,13 @@ return [
     ],
 
     'resources' => [
+        app_path('DTO'),
         app_path('Models'),
     ],
 
     'formats' => [
         'jsonld' => ['application/ld+json'],
-        // 'jsonapi' => ['application/vnd.api+json'],
+        'jsonapi' => ['application/vnd.api+json'],
         // 'csv' => ['text/csv'],
     ],
 
@@ -44,7 +45,7 @@ return [
 
     'docs_formats' => [
         'jsonld' => ['application/ld+json'],
-        // 'jsonapi' => ['application/vnd.api+json'],
+        'jsonapi' => ['application/vnd.api+json'],
         'jsonopenapi' => ['application/vnd.openapi+json'],
         'html' => ['text/html'],
     ],
